@@ -1,0 +1,57 @@
+name: "Text und Darstellung"
+description: "Melde einen Textfehler, eine fehlerhafte Anzeige oder einen Verbesserungsvorschlag."
+body:
+  - type: "markdown"
+    attributes:
+      value: "Danke für deine Hilfe! Bei fehlenden Versionen reichen „unbekannt“ oder „nicht installiert“. Entferne persönliche Daten und private Pfade. Bitte keine Spielstände, vollständigen Protokolle, Spiel- oder Moddateien hochladen."
+  - type: "dropdown"
+    id: "mod"
+    attributes:
+      label: "Welche Mod betrifft es?"
+      options:
+        - "AdvancedGunneryControl – Clanker Fork"
+        - "Stellar Network Revamped"
+        - "Nexerelin"
+        - "AdvancedGunneryControl – Original"
+    validations:
+      required: true
+  - type: "dropdown"
+    id: "art"
+    attributes:
+      label: "Was ist dir aufgefallen?"
+      options:
+        - "Englischer Text"
+        - "Übersetzungsfehler"
+        - "Rechtschreibung oder Grammatik"
+        - "Darstellungsproblem"
+        - "Verbesserungsvorschlag"
+    validations:
+      required: true
+  - type: "input"
+    id: "original"
+    attributes:
+      label: "Version der Originalmod"
+    validations:
+      required: true
+  - type: "input"
+    id: "paket"
+    attributes:
+      label: "Version des Sprachpakets"
+    validations:
+      required: true
+  - type: "input"
+    id: "spiel"
+    attributes:
+      label: "Starsector-Version"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "bericht"
+    attributes:
+      label: "Wo steht der Text und was würdest du ändern?"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "zusatz"
+    attributes:
+      label: "Zugeschnittener Screenshot oder Angaben zur Anzeige (optional)"
