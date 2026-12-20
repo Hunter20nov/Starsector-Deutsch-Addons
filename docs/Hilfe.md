@@ -6,11 +6,11 @@
 
 ## Welche Ausgabe von AdvancedGunneryControl habe ich?
 
-Vergleiche die Quelle deiner Mod mit den Links zum [Original](../Mods/AdvancedGunneryControl/README.md) und zum [Clanker Fork](../Mods/AdvancedGunneryControl-Clanker-Fork/README.md). Der Name im Launcher allein reicht zur Unterscheidung nicht immer aus.
+Auf der Seite zum [Clanker Fork](../Mods/AdvancedGunneryControl-Clanker-Fork/README.md) findest du die Bezugsquelle und die Versionsnummer zum Vergleich. Der Name im Launcher allein reicht zur Unterscheidung nicht immer aus.
 
 ## Kann ich meinen Spielstand weiterspielen?
 
-Das ist für alle vier Sprachpakete noch offen. Sichere deine Kampagne vor Änderungen separat. Wenn nach einem Wechsel eine Mod fehlt, überschreibe deinen bisherigen Spielstand nicht.
+Das ist für alle drei Sprachpakete noch offen. Sichere deine Kampagne vor Änderungen separat. Wenn nach einem Wechsel eine Mod fehlt, überschreibe deinen bisherigen Spielstand nicht.
 
 ## Eine Mod fehlt oder Starsector startet nicht
 

@@ -25,13 +25,12 @@ Wähle deine Mod aus, um mehr über die Übersetzung, die Originalautoren und di
 | [AdvancedGunneryControl – Clanker Fork](Mods/AdvancedGunneryControl-Clanker-Fork/README.md) | 1.23.0 | In Erprobung | Noch nicht verfügbar |
 | [Stellar Network Revamped](Mods/Stellar-Network-Revamped/README.md) | 3.5.1 | In Erprobung | Noch nicht verfügbar |
 | [Nexerelin](Mods/Nexerelin/README.md) | 0.12.3d | In Vorbereitung | Noch nicht verfügbar |
-| [AdvancedGunneryControl – Original](Mods/AdvancedGunneryControl/README.md) | 1.20.0 | Zurückgestellt | Noch nicht verfügbar |
 
 Die Originalversion zeigt dir, mit welcher Fassung ich arbeite. **In Erprobung** bedeutet, dass es bereits eine Arbeitsfassung gibt. Ob sie mit deiner Spielversion und deinem Spielstand funktioniert, ist noch offen.
 
 ## Installation und Kompatibilität
 
-Prüfe zuerst auf der Modseite, welche Fassung du hast. Besonders bei AdvancedGunneryControl ist die Unterscheidung zwischen Original und Clanker Fork wichtig. Installiere die passende Originalmod mit ihren Bibliotheken nach der Anleitung der Autoren.
+Prüfe zuerst auf der Modseite, welche Fassung du hast. Für AdvancedGunneryControl brauchst du den Clanker Fork. Installiere die passende Originalmod mit ihren Bibliotheken nach der Anleitung der Autoren.
 
 Noch ist kein Sprachpaket erschienen. Sobald eines verfügbar ist, findest du den Download und die passenden Installationsschritte auf der jeweiligen Modseite.
 
@@ -41,7 +40,9 @@ Ein herzliches Dankeschön an **Alex** und **Fractal Softworks** für Starsector
 
 [PatchLib im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36191.0) · [PatchLib 1.1.2 auf GitHub](https://github.com/Lukas22041/PatchLib/releases/tag/1.1.2)
 
-Vielen Dank an **DesperatePeter** und **ExiledPortals**, **Jaghaimo** und **inheritanceXIV** sowie **Zaphide** und **Histidine** für ihre Arbeit an den Mods. Die [Projekthinweise](NOTICE.md) führen dich zu den Originalen.
+Vielen Dank an DesperatePeter für die Entwicklung von AdvancedGunneryControl und an Portals für die Weiterentwicklung als Clanker Fork.
+
+Danke auch an **Jaghaimo** und **inheritanceXIV** sowie **Zaphide** und **Histidine** für ihre Arbeit an den Mods. Die [Projekthinweise](NOTICE.md) führen dich zu den Originalen.
 
 ## Hilf mir beim Feinschliff
 

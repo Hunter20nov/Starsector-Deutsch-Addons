@@ -21,7 +21,7 @@ Ich habe die Texte des Sprachkatalogs bearbeitet. Technische Bezeichnungen, Teil
 
 ## Installation und Spielstände
 
-Achte auf den Zusatz **Clanker Fork**. Das Sprachpaket für diese Fassung ist vom [AGC-Original](../AdvancedGunneryControl/README.md) getrennt. Du brauchst die Originalmod und ihre Bibliotheken separat.
+Achte auf den Zusatz **Clanker Fork**. Du brauchst die Originalmod und ihre Bibliotheken separat.
 
 Ob du das Sprachpaket in einer laufenden Kampagne hinzufügen oder entfernen kannst, ist noch offen. Sichere deinen Spielstand vor einem Wechsel.
 

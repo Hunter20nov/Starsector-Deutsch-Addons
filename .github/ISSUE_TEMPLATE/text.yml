@@ -12,7 +12,6 @@ body:
         - "AdvancedGunneryControl – Clanker Fork"
         - "Stellar Network Revamped"
         - "Nexerelin"
-        - "AdvancedGunneryControl – Original"
     validations:
       required: true
   - type: "dropdown"
