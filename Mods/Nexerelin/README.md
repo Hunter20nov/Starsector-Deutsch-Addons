@@ -17,7 +17,7 @@ Nexerelin erweitert die Kampagne um Diplomatie und Eroberungen. Du kannst dich e
 
 ## Übersetzung und Einschränkungen
 
-Ich habe den Textumfang gesichtet. Welche Dialoge, Missionen und Menüs eine erste Fassung abdecken wird, ist noch offen.
+Eine erste Fassung der deutschen Übersetzung wurde bereits in Teilen im Spiel erprobt. Das Sprachpaket befindet sich weiterhin in Vorbereitung.
 
 ## Installation und Spielstände
 

@@ -1,10 +1,16 @@
 # Stellar Network Revamped
 
-**In Erprobung · Originalversion 3.5.1 · Deutsch 0.1.2 (unveröffentlicht)**
+**Öffentliche Beta · Originalversion 3.5.1 · Deutsch 0.1.2 · 20. Dezember 2026**
 
 Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Übersichten. Im Launcher kann dir die Mod unter dem Namen **Stellar Networks** begegnen.
 
 [Originalmod auf GitHub](https://github.com/inheritanceXIV/Stellar-Network-Revamped) · Jaghaimo · Weiterentwicklung von inheritanceXIV
+
+## 📥 Download
+
+[**Deutsches Sprachpaket herunterladen**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.2/Stellar-Network-Revamped-Deutsch-v0.1.2.zip)
+
+[Versionshinweise und weitere Informationen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.2)
 
 ## Voraussetzungen
 
@@ -17,7 +23,7 @@ Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Über
 
 ## Installation
 
-Die Originalmod und beide Bibliotheken brauchst du separat. Die deutsche Grundspielübersetzung ist optional. Die folgenden Schritte gelten nach der Veröffentlichung.
+Die Originalmod und beide Bibliotheken brauchst du separat. Die deutsche Grundspielübersetzung ist optional. Lade oben die Datei `Stellar-Network-Revamped-Deutsch-v0.1.2.zip` herunter.
 
 1. Beende Starsector und sichere deine Spielstände. Installiere LazyLib, LunaLib und Stellar Network Revamped 3.5.1.
 2. Prüfe, ob die Datei der Originalmod unter `mods/stelnet/mod_info.json` liegt. Verschiebe eine ältere deutsche Stellar-Ergänzung aus `mods`.
@@ -43,12 +49,8 @@ Die deutsche Bearbeitung stammt von Starsector Deutsch. Das Sprachpaket **Stella
 
 [Installation](../../docs/Installation.md) · [Kompatibilität](../../docs/Kompatibilitaet.md) · [Hilfe](../../docs/Hilfe.md)
 
-## Download
-
-Noch nicht verfügbar
-
 ## Versionsverlauf
 
-- **0.1.2 · unveröffentlicht** – Ich habe diese Fassung zusammen mit dem Clanker Fork Deutsch 0.1.0 erfolgreich im Spiel getestet. Dabei habe ich unter anderem den Warenmarkt, die Marktübersicht und die Abfragen geprüft.
+- **0.1.2 · Öffentliche Beta · 20. Dezember 2026** – Ich habe diese Fassung zusammen mit dem Clanker Fork Deutsch 0.1.0 erfolgreich im Spiel getestet. Dabei habe ich unter anderem den Warenmarkt, die Marktübersicht und die Abfragen geprüft.
 
 [Zurück zur Übersicht](../../README.md)

@@ -1,10 +1,16 @@
 # AdvancedGunneryControl – Clanker Fork
 
-**In Erprobung · Originalversion 1.23.0 · Deutsch 0.1.1 (unveröffentlicht)**
+**Öffentliche Beta · Originalversion 1.23.0 · Deutsch 0.1.1 · 20. Dezember 2026**
 
 Mit dem Clanker Fork kannst du festlegen, wann die Waffen deiner Schiffe automatisch feuern. So kannst du etwa einzelne Waffen gezielt gegen Schilde einsetzen.
 
 [Originalmod auf GitHub](https://github.com/ExiledPortals/starsector-advanced-weapon-control) · DesperatePeter · Weiterentwicklung von ExiledPortals
+
+## 📥 Download
+
+[**Deutsches Sprachpaket herunterladen**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.1/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip)
+
+[Versionshinweise und weitere Informationen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.1)
 
 ## Voraussetzungen
 
@@ -17,7 +23,7 @@ Mit dem Clanker Fork kannst du festlegen, wann die Waffen deiner Schiffe automat
 
 ## Installation
 
-Du brauchst den **Clanker Fork 1.23.0** und beide Bibliotheken separat. Die deutsche Grundspielübersetzung ist optional. Die folgenden Schritte gelten nach der Veröffentlichung.
+Du brauchst den **Clanker Fork 1.23.0** und beide Bibliotheken separat. Die deutsche Grundspielübersetzung ist optional. Lade oben die Datei `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip` herunter.
 
 1. Beende Starsector und sichere deine Spielstände. Installiere LazyLib, MagicLib und den Clanker Fork.
 2. Verschiebe eine frühere deutsche Ergänzung für den Fork aus `mods`. Entpacke `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip` direkt nach `mods`. Die Datei `mod_info.json` muss unmittelbar im Ordner `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1` liegen.
@@ -39,13 +45,9 @@ Die deutsche Bearbeitung stammt von Starsector Deutsch. Die Datei `LICENSE.txt` 
 
 [Installation](../../docs/Installation.md) · [Kompatibilität](../../docs/Kompatibilitaet.md) · [Hilfe](../../docs/Hilfe.md)
 
-## Download
-
-Noch nicht verfügbar
-
 ## Versionsverlauf
 
-- **0.1.1 · unveröffentlicht** – Die Bezeichnung „Feuerart“ ist technisch geprüft. Die Anzeige im Spiel ist noch unbestätigt.
+- **0.1.1 · Öffentliche Beta · 20. Dezember 2026** – Die Bezeichnung „Feuerart“ ist technisch geprüft. Die Anzeige im Spiel ist noch unbestätigt.
 - **0.1.0 · unveröffentlichte Testfassung** – Gemeinsamer Spieltest mit Stellar Network Revamped Deutsch 0.1.2 erfolgreich.
 
 [Zurück zur Übersicht](../../README.md)

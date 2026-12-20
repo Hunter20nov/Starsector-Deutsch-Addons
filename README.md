@@ -2,11 +2,21 @@
 
 **Deutsche Sprachpakete für Starsector-Mods**
 
-Ich übersetze die Feuerleitung des Clanker Forks und die Markt- und Lagerübersichten von Stellar Network Revamped. Für jede der beiden Mods arbeite ich an einem eigenen inoffiziellen Sprachpaket.
-
-Du brauchst jeweils die **Originalmod** und ihre Bibliotheken. Sie sind in den Sprachpaketen nicht enthalten. Die deutsche Grundspielübersetzung ist optional. Mehr dazu findest du auf der [Projektseite zum Grundspiel](https://github.com/Hunter20nov/Starsector-Deutsch-Mod) und im [Projektbeitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36949.0).
+Mit meinen ersten beiden Sprachpaketen kannst du die Feuerleitung des Clanker Forks und die Markt- und Lagerübersichten von Stellar Network Revamped auf Deutsch nutzen. Beide Übersetzungen sind als öffentliche Beta verfügbar.
 
 [Installation](docs/Installation.md) · [Kompatibilität](docs/Kompatibilitaet.md) · [Hilfe und Spielstände](docs/Hilfe.md) · [Änderungen](CHANGELOG.md) · [Feedback geben](CONTRIBUTING.md)
+
+## Sprachpakete und Downloads
+
+Klicke auf **📥 ZIP herunterladen**, um das Sprachpaket direkt zu laden. Der Modname führt dich zur Anleitung, die deutsche Versionsnummer zu den Versionshinweisen.
+
+| Mod | Original | Deutsch | Status | Download |
+| --- | --- | --- | --- | --- |
+| [AdvancedGunneryControl – Clanker Fork](Mods/AdvancedGunneryControl-Clanker-Fork/README.md) | 1.23.0 | [0.1.1](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.1) | Öffentliche Beta | [📥 ZIP herunterladen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.1/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip) |
+| [Stellar Network Revamped](Mods/Stellar-Network-Revamped/README.md) | 3.5.1 | [0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.2) | Öffentliche Beta | [📥 ZIP herunterladen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.2/Stellar-Network-Revamped-Deutsch-v0.1.2.zip) |
+| [Nexerelin](Mods/Nexerelin/README.md) | 0.12.3d | – | In Vorbereitung | Noch nicht verfügbar |
+
+Du brauchst jeweils die **Originalmod und ihre Bibliotheken**. Sie sind in den Sprachpaketen nicht enthalten.
 
 ## Freiwillige Unterstützung
 
@@ -16,16 +26,6 @@ Eine Unterstützung über Ko-fi ist rein freiwillig.
 
 [**☕ Spendiere mir einen Kaffee**](https://ko-fi.com/starsectordeutschmod)
 
-## Sprachpakete und Downloads
-
-**Noch ist kein Sprachpaket veröffentlicht.** Über den Namen der Mod kommst du zur Anleitung und zu den Originalquellen.
-
-| Mod | Original | Deutsch | Status | Download |
-| --- | --- | --- | --- | --- |
-| [AdvancedGunneryControl – Clanker Fork](Mods/AdvancedGunneryControl-Clanker-Fork/README.md) | 1.23.0 | 0.1.1 | In Erprobung | Noch nicht verfügbar |
-| [Stellar Network Revamped](Mods/Stellar-Network-Revamped/README.md) | 3.5.1 | 0.1.2 | In Erprobung | Noch nicht verfügbar |
-| [Nexerelin](Mods/Nexerelin/README.md) | 0.12.3d | – | In Vorbereitung | Noch nicht verfügbar |
-
 ## Installation und Kompatibilität
 
 Beide Sprachpakete sind für **Starsector 0.98.5a-RC10** vorgesehen. Welche Fassungen ich im Spiel getestet habe, findest du unter [Kompatibilität](docs/Kompatibilitaet.md).
@@ -34,6 +34,16 @@ Beide Sprachpakete sind für **Starsector 0.98.5a-RC10** vorgesehen. Welche Fass
 - **Stellar Network Revamped** benötigt LazyLib und LunaLib. Achte beim Entpacken auf die [Ordner für Original und Übersetzung](Mods/Stellar-Network-Revamped/README.md#installation).
 
 Sichere vor Änderungen deine Spielstände. Wie du das passende Paket erkennst und wohin es gehört, zeigt dir die [Installationsanleitung](docs/Installation.md).
+
+## 🚀 Starsector auf Deutsch
+
+Du möchtest auch das Grundspiel auf Deutsch erleben? Hier findest du meine deutsche Übersetzung für Starsector mit allen Informationen zur Installation und den aktuellen Downloads.
+
+[**Zur deutschen Grundspielübersetzung**](https://github.com/Hunter20nov/Starsector-Deutsch-Mod)
+
+Die deutsche Grundspielübersetzung ist für die beiden derzeit verfügbaren Sprachpakete optional.
+
+[Projektbeitrag im Starsector-Forum](https://fractalsoftworks.com/forum/index.php?topic=36949.0)
 
 ## Danksagung
 
@@ -51,4 +61,9 @@ Ein Begriff ist unklar, eine Zeile abgeschnitten oder eine Mod macht Probleme? �
 
 ## English summary
 
-I’m working on unofficial German language packs for Starsector mods. AdvancedGunneryControl – Clanker Fork (1.23.0, German 0.1.1) and Stellar Network Revamped (3.5.1, German 0.1.2) are in testing for Starsector 0.98.5a-RC10. Each pack requires the original mod and its libraries. The German base game translation is optional. Nexerelin is in preparation. No language packs are available for download yet.
+My first two German language packs for Starsector mods are available as public betas for Starsector 0.98.5a-RC10.
+
+- **AdvancedGunneryControl – Clanker Fork 1.23.0** · [German v0.1.1](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.1) · [Download ZIP](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.1/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip)
+- **Stellar Network Revamped 3.5.1** · [German v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.2) · [Download ZIP](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.2/Stellar-Network-Revamped-Deutsch-v0.1.2.zip)
+
+Each pack requires the original mod and its libraries. My [German translation of the base game](https://github.com/Hunter20nov/Starsector-Deutsch-Mod) is optional for both packs. The German language pack for Nexerelin is still in preparation.

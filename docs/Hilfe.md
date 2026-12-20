@@ -1,8 +1,10 @@
 # Hilfe und Spielstände
 
-## Warum finde ich keinen Download?
+## Wo finde ich die richtige ZIP-Datei?
 
-„Noch nicht verfügbar“ bedeutet, dass es für diese Mod noch kein veröffentlichtes Sprachpaket gibt. Der Bearbeitungsstatus zeigt dir, wie weit ich mit der Übersetzung bin.
+In der [Übersicht](../README.md) findest du neben dem Clanker Fork und Stellar Network Revamped jeweils den Link **📥 ZIP herunterladen**. Die deutsche Versionsnummer öffnet die jeweilige Release-Seite. Unter **Assets** findest du die ZIP des Sprachpakets. Die Archive **Source code** enthalten nur die Projektunterlagen.
+
+Für [Nexerelin](../Mods/Nexerelin/README.md) ist noch kein Download verfügbar.
 
 ## Welche Ausgabe von AdvancedGunneryControl habe ich?
 
