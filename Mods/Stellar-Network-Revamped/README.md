@@ -17,7 +17,7 @@ Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Über
 
 ## Übersetzung und Einschränkungen
 
-Ich habe 208 Einträge und die Namen von drei Reitern übersetzt. Einzelne fest eingebaute Texte und Einstellungen bleiben auf Englisch. Die [Lizenzangaben im Sprachpaket](../../NOTICE.md) sind noch zu ergänzen.
+Ich habe 208 Einträge und die Namen von drei Reitern übersetzt. Einzelne fest eingebaute Texte und Einstellungen bleiben auf Englisch. Das Sprachpaket enthält den vollständigen GPLv3-Lizenztext sowie [Hinweise zu Herkunft und Änderungen](../../NOTICE.md).
 
 ## Installation und Spielstände
 
