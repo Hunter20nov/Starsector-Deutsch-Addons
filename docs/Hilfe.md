@@ -8,9 +8,20 @@
 
 Auf der Seite zum [Clanker Fork](../Mods/AdvancedGunneryControl-Clanker-Fork/README.md) findest du die Bezugsquelle und die Versionsnummer zum Vergleich. Der Name im Launcher allein reicht zur Unterscheidung nicht immer aus.
 
+## Warum bleiben Texte englisch?
+
+Prüfe, ob die Originalmod und die deutsche Ergänzung in getrennten Ordnern liegen und beide im Launcher aktiviert sind. Ein weiterer Sprachkatalog kann deutsche Texte überschreiben.
+
+- **Clanker Fork** – Die Namen der Waffentags und Schiffsmodi bleiben englisch. Wenn du mit dem Mauszeiger über einem Tag verweilst, erscheint seine deutsche Erklärung.
+- **Stellar Network Revamped** – Prüfe die [Ordnernamen und den vollständigen Pfad](../Mods/Stellar-Network-Revamped/README.md#installation). Einzelne fest eingebaute Anzeigen und Einstellungen können englisch bleiben.
+
+## Warum reagiert im Gefecht noch eine andere Funktion auf J?
+
+Beim Clanker Fork öffnet und schließt **J** die Feuerleitung. Der vierte MagicLib-Subsystemplatz kann dieselbe Taste verwenden. Mit der optionalen LunaLib kannst du die Tastenbelegung anpassen.
+
 ## Kann ich meinen Spielstand weiterspielen?
 
-Im [gemeinsamen Spieltest](Kompatibilitaet.md) mit dem Clanker Fork Deutsch 0.1.0 und Stellar Network Revamped Deutsch 0.1.2 konnte ich die Kampagne speichern. Das erneute Laden steht noch aus. Ob du die Sprachpakete in einer laufenden Kampagne hinzufügen oder entfernen kannst, ist weiterhin offen.
+Im [gemeinsamen Spieltest](Kompatibilitaet.md) mit dem Clanker Fork Deutsch 0.1.0 und Stellar Network Revamped Deutsch 0.1.2 konnte ich die Kampagne speichern. Das erneute Laden wurde nicht vollständig geprüft. Ob du die Sprachpakete in einer laufenden Kampagne hinzufügen oder entfernen kannst, ist weiterhin offen.
 
 Bei Stellar Network Revamped können gespeicherte Übersichten nach einem Sprachwechsel frühere Texte behalten.
 

@@ -12,18 +12,34 @@ Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Über
 | --- | --- |
 | Arbeitsgrundlage | Stellar Network Revamped 3.5.1 |
 | Starsector laut Originalmod | 0.98.5a-RC10 |
-| Benötigte Bibliotheken | LunaLib und dafür LazyLib |
+| Benötigte Bibliotheken | LazyLib 3.0 und LunaLib 2.1.0 |
 | Im Spiel getestet | Deutsch 0.1.2 mit Starsector 0.98.5a-RC10 |
 
-## Übersetzung und Einschränkungen
+## Installation
 
-Ich habe 208 Einträge und die Namen von drei Reitern übersetzt. Einzelne fest eingebaute Texte und Einstellungen bleiben auf Englisch. Das Sprachpaket enthält den vollständigen GPLv3-Lizenztext sowie [Hinweise zu Herkunft und Änderungen](../../NOTICE.md).
+Die Originalmod und beide Bibliotheken brauchst du separat. Die deutsche Grundspielübersetzung ist optional. Die folgenden Schritte gelten nach der Veröffentlichung.
 
-## Installation und Spielstände
+1. Beende Starsector und sichere deine Spielstände. Installiere LazyLib, LunaLib und Stellar Network Revamped 3.5.1.
+2. Prüfe, ob die Datei der Originalmod unter `mods/stelnet/mod_info.json` liegt. Verschiebe eine ältere deutsche Stellar-Ergänzung aus `mods`.
+3. Entpacke `Stellar-Network-Revamped-Deutsch-v0.1.2.zip` direkt nach `mods`. Die zweite Datei liegt dann unter `mods/Stellar-Network-Revamped-Deutsch-v0.1.2/mod_info.json`.
 
-Achte auf die Fassung **Revamped**. Die Versionsnummer hilft dir, sie von älteren Ausgaben von Stellar Networks zu unterscheiden. Du brauchst die Originalmod und ihre Bibliotheken separat.
+> **Lass die beiden Ordner getrennt.** Der vollständige Pfad des deutschen Zusatzes einschließlich aller übergeordneten Ordner darf die Kleinbuchstabenfolge `stelnet` nicht enthalten. Die Originalmod braucht genau diesen Ordnernamen.
 
-Ob du das Sprachpaket in einer laufenden Kampagne hinzufügen oder entfernen kannst, ist noch offen. Sichere deinen Spielstand vor einem Wechsel.
+Aktiviere im Launcher **LazyLib**, **LunaLib**, **Stellar Networks** und **Stellar Network Revamped Deutsch**. Verwende nur eine Sprachergänzung für Stellar. Die deutschen Daten müssen nach dem Original geladen werden.
+
+## Im Spiel
+
+Unter **Infos → Waren** findest du den Warenmarkt, unter **Infos → Märkte** die Marktübersicht und die Abfragen. Unter **Infos → Lager** siehst du die gelagerten Mengen.
+
+## Sprache und Spielstände
+
+Ich habe 208 von 233 Katalogeinträgen und drei Reiternamen übersetzt. 25 technisch genutzte Werte bleiben englisch. Auch fest eingebaute Texte, dynamische Namen und Einstellungen können englisch erscheinen.
+
+Gespeicherte Übersichten können nach einem Sprachwechsel frühere Texte behalten. Für die neuen Überschriften eignet sich am besten eine neue Kampagne. Große Lagerbestände, Filterkombinationen und das erneute Laden wurden nicht vollständig geprüft.
+
+## Herkunft und Lizenz
+
+Die deutsche Bearbeitung stammt von Starsector Deutsch. Das Sprachpaket **Stellar Network Revamped Deutsch 0.1.2** steht unter der GPLv3. Es enthält den vollständigen Lizenztext in `LICENSE.txt` sowie [Hinweise zu Herkunft und Änderungen](../../NOTICE.md#stellar-network-revamped).
 
 [Installation](../../docs/Installation.md) · [Kompatibilität](../../docs/Kompatibilitaet.md) · [Hilfe](../../docs/Hilfe.md)
 
