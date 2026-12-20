@@ -1,6 +1,6 @@
 # Starsector Deutsch – Addons
 
-**Deutsche Sprachpakete für ausgewählte Starsector-Mods**
+**Deutsche Sprachpakete für Starsector-Mods**
 
 Wenn du mit Nexerelin den Sektor eroberst oder im Gefecht das Feuer deiner Schiffe steuerst, möchte ich dir auch die Texte deiner Mods auf Deutsch zugänglich machen. Dafür arbeite ich an eigenen, inoffiziellen Sprachpaketen. Du kannst später für jede Mod einzeln auswählen, welche Übersetzung du nutzen möchtest.
 
@@ -50,4 +50,4 @@ Ein Begriff ist unklar, eine Zeile abgeschnitten oder eine Mod macht Probleme? �
 
 ## English summary
 
-I’m working on unofficial German language packs for selected Starsector mods. Each pack requires the original mod and its dependencies. The versions listed above are the ones I’m working with. No language packs are available for download yet.
+I’m working on unofficial German language packs for Starsector mods. Each pack requires the original mod and its dependencies. The versions listed above are the ones I’m working with. No language packs are available for download yet.
