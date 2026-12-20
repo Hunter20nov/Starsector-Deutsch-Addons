@@ -1,6 +1,6 @@
 # Stellar Network Revamped
 
-**In Erprobung · Originalversion 3.5.1**
+**In Erprobung · Originalversion 3.5.1 · Deutsch 0.1.2 (unveröffentlicht)**
 
 Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Übersichten. Im Launcher kann dir die Mod unter dem Namen **Stellar Networks** begegnen.
 
@@ -13,11 +13,11 @@ Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Über
 | Arbeitsgrundlage | Stellar Network Revamped 3.5.1 |
 | Starsector laut Originalmod | 0.98.5a-RC10 |
 | Benötigte Bibliotheken | LunaLib und dafür LazyLib |
-| Bestätigte Spielversion für das Sprachpaket | Noch offen |
+| Im Spiel getestet | Deutsch 0.1.2 mit Starsector 0.98.5a-RC10 |
 
 ## Übersetzung und Einschränkungen
 
-Einige Begriffe, Einstellungen und fest eingebaute Anzeigen bleiben auf Englisch. Die Zustimmung zur Weitergabe steht noch aus.
+Ich habe 208 Einträge und die Namen von drei Reitern übersetzt. Einzelne fest eingebaute Texte und Einstellungen bleiben auf Englisch. Die [Lizenzangaben im Sprachpaket](../../NOTICE.md) sind noch zu ergänzen.
 
 ## Installation und Spielstände
 
@@ -33,6 +33,6 @@ Noch nicht verfügbar
 
 ## Versionsverlauf
 
-Bisher ist keine Version des deutschen Sprachpakets erschienen.
+- **0.1.2 · unveröffentlicht** – Ich habe diese Fassung zusammen mit dem Clanker Fork Deutsch 0.1.0 erfolgreich im Spiel getestet. Dabei habe ich unter anderem den Warenmarkt, die Marktübersicht und die Abfragen geprüft.
 
 [Zurück zur Übersicht](../../README.md)

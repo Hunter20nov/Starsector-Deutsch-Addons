@@ -10,7 +10,11 @@ Auf der Seite zum [Clanker Fork](../Mods/AdvancedGunneryControl-Clanker-Fork/REA
 
 ## Kann ich meinen Spielstand weiterspielen?
 
-Das ist für alle drei Sprachpakete noch offen. Sichere deine Kampagne vor Änderungen separat. Wenn nach einem Wechsel eine Mod fehlt, überschreibe deinen bisherigen Spielstand nicht.
+Im [gemeinsamen Spieltest](Kompatibilitaet.md) mit dem Clanker Fork Deutsch 0.1.0 und Stellar Network Revamped Deutsch 0.1.2 konnte ich die Kampagne speichern. Das erneute Laden steht noch aus. Ob du die Sprachpakete in einer laufenden Kampagne hinzufügen oder entfernen kannst, ist weiterhin offen.
+
+Bei Stellar Network Revamped können gespeicherte Übersichten nach einem Sprachwechsel frühere Texte behalten.
+
+Sichere deine Kampagne vor Änderungen separat. Wenn nach einem Wechsel eine Mod fehlt, überschreibe deinen bisherigen Spielstand nicht.
 
 ## Eine Mod fehlt oder Starsector startet nicht
 
