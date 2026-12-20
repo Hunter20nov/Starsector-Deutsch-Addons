@@ -30,12 +30,14 @@ body:
     id: "original"
     attributes:
       label: "Version der Originalmod"
+      description: "Zum Beispiel 1.23.0 beim Clanker Fork oder 3.5.1 bei Stellar Network Revamped."
     validations:
       required: true
   - type: "input"
     id: "paket"
     attributes:
       label: "Version des Sprachpakets"
+      description: "Zum Beispiel 0.1.1 beim Clanker Fork oder 0.1.2 bei Stellar Network Revamped. Gib die tatsächlich verwendete deutsche Version an."
     validations:
       required: true
   - type: "input"
