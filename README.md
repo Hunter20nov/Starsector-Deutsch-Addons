@@ -12,11 +12,13 @@ Mit meinen ersten beiden Sprachpaketen kannst du die Feuerleitung des Clanker Fo
 
 | Originalmod | Installation | DE-Version | Status | Download |
 | --- | --- | --- | --- | --- |
-| [AdvancedGunneryControl – Clanker Fork 1.23.0](https://github.com/ExiledPortals/starsector-advanced-weapon-control) | [Anleitung](Mods/AdvancedGunneryControl-Clanker-Fork/README.md#installation) | [0.1.1](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.1) | Öffentliche Beta | [**📥 Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.1/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip) |
-| [Stellar Network Revamped 3.5.1](https://github.com/inheritanceXIV/Stellar-Network-Revamped) | [Anleitung](Mods/Stellar-Network-Revamped/README.md#installation) | [0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.2) | Öffentliche Beta | [**📥 Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.2/Stellar-Network-Revamped-Deutsch-v0.1.2.zip) |
+| <img src="docs/images/Gunnery.png" width="36" height="36" alt="" align="absmiddle"> [AdvancedGunneryControl – Clanker Fork 1.23.0](https://github.com/ExiledPortals/starsector-advanced-weapon-control) | [Anleitung](Mods/AdvancedGunneryControl-Clanker-Fork/README.md#installation) | [0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2) | Öffentliche Beta | [**📥 Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.2/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip) |
+| <img src="docs/images/Stellar.png" width="36" height="36" alt="" align="absmiddle"> [Stellar Network Revamped 3.5.1](https://github.com/inheritanceXIV/Stellar-Network-Revamped) | [Anleitung](Mods/Stellar-Network-Revamped/README.md#installation) | [0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3) | Öffentliche Beta | [**📥 Deutsch (ZIP)**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.3/Stellar-Network-Revamped-Deutsch-v0.1.3.zip) |
 | [Nexerelin 0.12.3d](https://github.com/Histidine91/Nexerelin) | [Anleitung](Mods/Nexerelin/README.md#installation-und-spielstände) | – | In Vorbereitung | Noch nicht verfügbar |
 
 **Die jeweilige Originalmod und ihre Abhängigkeiten werden separat benötigt.** Die Downloads enthalten ausschließlich die deutschen Sprachpakete.
+
+Beide Sprachpakete haben jetzt ein eigenes Mod-Icon und enthalten die Dateien für die Versionsprüfung mit TriOS. Die deutschen Texte und die Voraussetzungen bleiben unverändert. TriOS ist optional. Wenn du Clanker Fork Deutsch 0.1.1 oder Stellar Network Revamped Deutsch 0.1.2 nutzt, [wechsle einmalig manuell](docs/Installation.md#aktualisieren-oder-entfernen).
 
 ## Freiwillige Unterstützung
 
@@ -63,7 +65,9 @@ Ein Begriff ist unklar, eine Zeile abgeschnitten oder eine Mod macht Probleme? �
 
 My first two German language packs for Starsector mods are available as public betas for Starsector 0.98.5a-RC10.
 
-- **AdvancedGunneryControl – Clanker Fork 1.23.0** · [German v0.1.1](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.1) · [📥 German Translation (ZIP)](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.1/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip)
-- **Stellar Network Revamped 3.5.1** · [German v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.2) · [📥 German Translation (ZIP)](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.2/Stellar-Network-Revamped-Deutsch-v0.1.2.zip)
+- **AdvancedGunneryControl – Clanker Fork 1.23.0** · [German v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2) · [📥 German Translation (ZIP)](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.2/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip)
+- **Stellar Network Revamped 3.5.1** · [German v0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3) · [📥 German Translation (ZIP)](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.3/Stellar-Network-Revamped-Deutsch-v0.1.3.zip)
+
+Both packs now include a mod icon and files for TriOS version checks. The translations and requirements are unchanged. TriOS is optional. If you already use either pack, [update it manually once](docs/Installation.md#aktualisieren-oder-entfernen).
 
 Each pack requires the original mod and its libraries. My [German translation of the base game](https://github.com/Hunter20nov/Starsector-Deutsch-Mod) is optional for both packs. The German language pack for Nexerelin is still in preparation.

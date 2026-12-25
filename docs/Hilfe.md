@@ -2,9 +2,13 @@
 
 ## Wo finde ich die richtige ZIP-Datei?
 
-In der [Übersicht](../README.md) findest du neben dem Clanker Fork und Stellar Network Revamped jeweils den Link **📥 ZIP herunterladen**. Die deutsche Versionsnummer öffnet die jeweilige Release-Seite. Unter **Assets** findest du die ZIP des Sprachpakets. Die Archive **Source code** enthalten nur die Projektunterlagen.
+In der [Übersicht](../README.md) findest du neben dem Clanker Fork und Stellar Network Revamped jeweils den Link **📥 Deutsch (ZIP)**. Die deutsche Versionsnummer öffnet die jeweilige Release-Seite. Unter **Assets** findest du die ZIP des Sprachpakets. Die Archive **Source code** enthalten nur die Projektunterlagen.
 
 Für [Nexerelin](../Mods/Nexerelin/README.md) ist noch kein Download verfügbar.
+
+## Brauche ich TriOS?
+
+Nein. Du kannst beide Sprachpakete weiterhin von Hand installieren. Clanker Fork Deutsch 0.1.1 und Stellar Network Revamped Deutsch 0.1.2 haben noch keine Versionsprüfung. [Wechsle einmalig manuell](Installation.md#aktualisieren-oder-entfernen), auch wenn dir kein Update angezeigt wird.
 
 ## Welche Ausgabe von AdvancedGunneryControl habe ich?
 
@@ -23,7 +27,7 @@ Beim Clanker Fork öffnet und schließt **J** die Feuerleitung. Der vierte Magic
 
 ## Kann ich meinen Spielstand weiterspielen?
 
-Im [gemeinsamen Spieltest](Kompatibilitaet.md) mit dem Clanker Fork Deutsch 0.1.0 und Stellar Network Revamped Deutsch 0.1.2 konnte ich die Kampagne speichern. Das erneute Laden wurde nicht vollständig geprüft. Ob du die Sprachpakete in einer laufenden Kampagne hinzufügen oder entfernen kannst, ist weiterhin offen.
+Ob du deine Kampagne nach einem Wechsel weiterspielen kannst, hängt auch von deiner [Modauswahl](Kompatibilitaet.md) ab.
 
 Bei Stellar Network Revamped können gespeicherte Übersichten nach einem Sprachwechsel frühere Texte behalten.
 

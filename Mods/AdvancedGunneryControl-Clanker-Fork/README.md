@@ -1,6 +1,6 @@
-# AdvancedGunneryControl – Clanker Fork
+# <img src="../../docs/images/Gunnery.png" width="36" height="36" alt="" align="absmiddle"> AdvancedGunneryControl – Clanker Fork
 
-**Öffentliche Beta · Originalversion 1.23.0 · Deutsch 0.1.1 · 20. Dezember 2026**
+**Öffentliche Beta · Originalversion 1.23.0 · Deutsch 0.1.2**
 
 Mit dem Clanker Fork kannst du festlegen, wann die Waffen deiner Schiffe automatisch feuern. So kannst du etwa einzelne Waffen gezielt gegen Schilde einsetzen.
 
@@ -8,9 +8,11 @@ Mit dem Clanker Fork kannst du festlegen, wann die Waffen deiner Schiffe automat
 
 ## 📥 Download
 
-[**Deutsches Sprachpaket herunterladen**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.1/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip)
+Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versionsprüfung mit TriOS. Die Übersetzung ist gegenüber Deutsch 0.1.1 unverändert. Du brauchst keine zusätzlichen Mods. TriOS ist optional.
 
-[Versionshinweise und weitere Informationen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.1)
+[**Deutsches Sprachpaket herunterladen**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.2/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip)
+
+[Versionshinweise und weitere Informationen](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2)
 
 ## Voraussetzungen
 
@@ -23,10 +25,12 @@ Mit dem Clanker Fork kannst du festlegen, wann die Waffen deiner Schiffe automat
 
 ## Installation
 
-Du brauchst den **Clanker Fork 1.23.0** und beide Bibliotheken separat. Die deutsche Grundspielübersetzung ist optional. Lade oben die Datei `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip` herunter.
+Wenn du Deutsch 0.1.1 verwendest, installiere Version 0.1.2 einmalig manuell. Sichere am besten deine Spielstände, bevor du ein Sprachpaket installierst, aktualisierst oder entfernst.
 
-1. Beende Starsector und sichere deine Spielstände. Installiere LazyLib, MagicLib und den Clanker Fork.
-2. Verschiebe eine frühere deutsche Ergänzung für den Fork aus `mods`. Entpacke `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1.zip` direkt nach `mods`. Die Datei `mod_info.json` muss unmittelbar im Ordner `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.1` liegen.
+Du brauchst den **Clanker Fork 1.23.0** und beide Bibliotheken separat. Die deutsche Grundspielübersetzung ist optional. Lade oben die Datei `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip` herunter.
+
+1. Beende Starsector. Installiere LazyLib, MagicLib und den Clanker Fork.
+2. Verschiebe eine frühere deutsche Ergänzung für den Fork aus `mods`. Entpacke `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip` direkt nach `mods`. Die Datei `mod_info.json` muss unmittelbar im Ordner `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2` liegen.
 3. Aktiviere im Launcher beide Bibliotheken, den Clanker Fork und **AdvancedGunneryControl – Clanker Fork Deutsch**. Verwende nur eine deutsche Ergänzung. Der deutsche Katalog muss nach dem Original geladen werden.
 
 ## Im Spiel
@@ -37,7 +41,7 @@ Du brauchst den **Clanker Fork 1.23.0** und beide Bibliotheken separat. Die deut
 
 Ich habe alle 208 Einträge des Sprachkatalogs bearbeitet. Die Waffentags und Namen der Schiffsmodi bleiben als technische Kennungen auf Englisch. Auch Profilnamen, Konsolenhilfe und einzelne Einstellungen können englisch bleiben. Der Katalog verwendet `en_US`. Du musst die Spielsprache nicht ändern.
 
-Ob du die Übersetzung in einer laufenden Kampagne aktualisieren oder entfernen kannst, ist noch offen. Das erneute Laden wurde nicht vollständig geprüft.
+Wie sich ein Wechsel in deiner laufenden Kampagne auswirkt, kann von deiner Modauswahl abhängen.
 
 ## Herkunft und Lizenz
 
@@ -47,6 +51,7 @@ Die deutsche Bearbeitung stammt von Starsector Deutsch. Die Datei `LICENSE.txt` 
 
 ## Versionsverlauf
 
+- [**0.1.2 · Öffentliche Beta**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2) – Eigenes Mod-Icon und Vorbereitung der TriOS-Versionsprüfung. Die deutschen Texte bleiben unverändert.
 - **0.1.1 · Öffentliche Beta · 20. Dezember 2026** – Die Bezeichnung „Feuerart“ ist technisch geprüft. Die Anzeige im Spiel ist noch unbestätigt.
 - **0.1.0 · unveröffentlichte Testfassung** – Gemeinsamer Spieltest mit Stellar Network Revamped Deutsch 0.1.2 erfolgreich.
 
