@@ -1,0 +1,11 @@
+{
+  "modName": "AdvancedGunneryControl – Clanker Fork Deutsch",
+  "masterVersionFile": "https://raw.githubusercontent.com/Hunter20nov/Starsector-Deutsch-Addons/main/versions/starsector_deutsch_agc_clanker_fork.version",
+  "modVersion": {
+    "major": 0,
+    "minor": 1,
+    "patch": 2
+  },
+  "directDownloadURL": "https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.2/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip",
+  "changelogURL": "https://raw.githubusercontent.com/Hunter20nov/Starsector-Deutsch-Addons/main/versions/starsector_deutsch_agc_clanker_fork.md"
+}

@@ -1,0 +1,11 @@
+{
+  "modName": "Stellar Network Revamped Deutsch",
+  "masterVersionFile": "https://raw.githubusercontent.com/Hunter20nov/Starsector-Deutsch-Addons/main/versions/starsector_deutsch_stellar_network_revamped.version",
+  "modVersion": {
+    "major": 0,
+    "minor": 1,
+    "patch": 3
+  },
+  "directDownloadURL": "https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.3/Stellar-Network-Revamped-Deutsch-v0.1.3.zip",
+  "changelogURL": "https://raw.githubusercontent.com/Hunter20nov/Starsector-Deutsch-Addons/main/versions/starsector_deutsch_stellar_network_revamped.md"
+}
