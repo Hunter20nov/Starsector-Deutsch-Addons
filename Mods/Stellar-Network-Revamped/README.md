@@ -8,7 +8,7 @@ Stellar Network Revamped bündelt Informationen aus dem Sektor in mehreren Über
 
 ## 📥 Download
 
-Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versionsprüfung mit TriOS. Die Übersetzung ist gegenüber Deutsch 0.1.2 unverändert. Du brauchst keine zusätzlichen Mods. TriOS ist optional.
+Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versionsprüfung mit TriOS. Die Übersetzung und die Voraussetzungen sind gegenüber Deutsch 0.1.2 unverändert. TriOS ist optional.
 
 [**Deutsches Sprachpaket herunterladen**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.3/Stellar-Network-Revamped-Deutsch-v0.1.3.zip)
 
@@ -25,15 +25,17 @@ Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versi
 
 ## Installation
 
-Wenn du Deutsch 0.1.2 verwendest, installiere Version 0.1.3 einmalig manuell. Sichere am besten deine Spielstände, bevor du ein Sprachpaket installierst, aktualisierst oder entfernst.
+Sichere am besten deine Spielstände, bevor du ein Sprachpaket installierst, aktualisierst oder entfernst.
 
-Die Originalmod und beide Bibliotheken brauchst du separat. Die deutsche Grundspielübersetzung ist optional. Lade oben die Datei `Stellar-Network-Revamped-Deutsch-v0.1.3.zip` herunter.
+**Wechsel von Deutsch 0.1.2** – Installiere Version 0.1.3 einmalig manuell.
 
-1. Beende Starsector. Installiere LazyLib, LunaLib und Stellar Network Revamped 3.5.1.
-2. Prüfe, ob die Datei der Originalmod unter `mods/stelnet/mod_info.json` liegt. Verschiebe eine ältere deutsche Stellar-Ergänzung aus `mods`.
-3. Entpacke `Stellar-Network-Revamped-Deutsch-v0.1.3.zip` direkt nach `mods`. Die zweite Datei liegt dann unter `mods/Stellar-Network-Revamped-Deutsch-v0.1.3/mod_info.json`.
+Du brauchst **Stellar Network Revamped 3.5.1**, LazyLib und LunaLib separat. Die deutsche Grundspielübersetzung ist optional.
 
-> **Lass die beiden Ordner getrennt.** Der vollständige Pfad des deutschen Zusatzes einschließlich aller übergeordneten Ordner darf die Kleinbuchstabenfolge `stelnet` nicht enthalten. Die Originalmod braucht genau diesen Ordnernamen.
+1. Beende Starsector. Installiere die benötigten Bibliotheken und die Originalmod, falls sie noch fehlen.
+2. Prüfe, ob die Datei `mod_info.json` der Originalmod unter `mods/stelnet/mod_info.json` liegt. Falls du bereits ein deutsches Sprachpaket für Stellar verwendest, verschiebe nur dessen Ordner aus `mods`.
+3. Entpacke `Stellar-Network-Revamped-Deutsch-v0.1.3.zip` direkt nach `mods`. Die Datei `mod_info.json` des Sprachpakets liegt dann unter `mods/Stellar-Network-Revamped-Deutsch-v0.1.3/mod_info.json`.
+
+> **Lass die beiden Ordner getrennt.** Die Originalmod muss im Ordner `stelnet` liegen. Beim deutschen Sprachpaket darf `stelnet` in dieser Schreibweise nirgendwo im Pfad vorkommen, auch nicht im Namen eines übergeordneten Ordners.
 
 Aktiviere im Launcher **LazyLib**, **LunaLib**, **Stellar Networks** und **Stellar Network Revamped Deutsch**. Verwende nur eine Sprachergänzung für Stellar. Die deutschen Daten müssen nach dem Original geladen werden.
 

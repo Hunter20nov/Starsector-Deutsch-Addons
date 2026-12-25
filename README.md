@@ -8,7 +8,7 @@ Mit meinen ersten beiden Sprachpaketen kannst du die Feuerleitung des Clanker Fo
 
 ## Deutsche Sprachpakete und Downloads
 
-Über den Namen der Originalmod gelangst du zur jeweiligen Projektseite. Unter Anleitung findest du die Installationshinweise. Mit einem Klick auf die DE-Version öffnest du die Versionshinweise unserer Übersetzung.
+Der Name der Originalmod führt dich zur Projektseite. Unter **Anleitung** findest du die Installationshinweise. Ein Klick auf die **DE-Version** öffnet die Versionshinweise zum Sprachpaket.
 
 | Originalmod | Installation | DE-Version | Status | Download |
 | --- | --- | --- | --- | --- |
@@ -68,6 +68,6 @@ My first two German language packs for Starsector mods are available as public b
 - **AdvancedGunneryControl – Clanker Fork 1.23.0** · [German v0.1.2](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/agc-clanker-de-v0.1.2) · [📥 German Translation (ZIP)](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.2/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip)
 - **Stellar Network Revamped 3.5.1** · [German v0.1.3](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/tag/stellar-network-revamped-de-v0.1.3) · [📥 German Translation (ZIP)](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/stellar-network-revamped-de-v0.1.3/Stellar-Network-Revamped-Deutsch-v0.1.3.zip)
 
-Both packs now include a mod icon and files for TriOS version checks. The translations and requirements are unchanged. TriOS is optional. If you already use either pack, [update it manually once](docs/Installation.md#aktualisieren-oder-entfernen).
+Both packs now include a mod icon and files for TriOS version checks. The translations and requirements are unchanged. TriOS is optional. If you use v0.1.1 of the German pack for Clanker Fork or v0.1.2 of the German pack for Stellar Network Revamped, [update it manually once](docs/Installation.md#aktualisieren-oder-entfernen).
 
-Each pack requires the original mod and its libraries. My [German translation of the base game](https://github.com/Hunter20nov/Starsector-Deutsch-Mod) is optional for both packs. The German language pack for Nexerelin is still in preparation.
+Install the original mod and its required libraries separately. My [German translation of the base game](https://github.com/Hunter20nov/Starsector-Deutsch-Mod) is optional for both packs. The German language pack for Nexerelin is still in preparation.

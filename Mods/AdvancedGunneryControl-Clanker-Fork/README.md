@@ -8,7 +8,7 @@ Mit dem Clanker Fork kannst du festlegen, wann die Waffen deiner Schiffe automat
 
 ## 📥 Download
 
-Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versionsprüfung mit TriOS. Die Übersetzung ist gegenüber Deutsch 0.1.1 unverändert. Du brauchst keine zusätzlichen Mods. TriOS ist optional.
+Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versionsprüfung mit TriOS. Die Übersetzung und die Voraussetzungen sind gegenüber Deutsch 0.1.1 unverändert. TriOS ist optional.
 
 [**Deutsches Sprachpaket herunterladen**](https://github.com/Hunter20nov/Starsector-Deutsch-Addons/releases/download/agc-clanker-de-v0.1.2/AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip)
 
@@ -25,13 +25,16 @@ Das Sprachpaket hat ein eigenes Mod-Icon und enthält die Dateien für die Versi
 
 ## Installation
 
-Wenn du Deutsch 0.1.1 verwendest, installiere Version 0.1.2 einmalig manuell. Sichere am besten deine Spielstände, bevor du ein Sprachpaket installierst, aktualisierst oder entfernst.
+Sichere am besten deine Spielstände, bevor du ein Sprachpaket installierst, aktualisierst oder entfernst.
 
-Du brauchst den **Clanker Fork 1.23.0** und beide Bibliotheken separat. Die deutsche Grundspielübersetzung ist optional. Lade oben die Datei `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip` herunter.
+**Wechsel von Deutsch 0.1.1** – Installiere Version 0.1.2 einmalig manuell.
 
-1. Beende Starsector. Installiere LazyLib, MagicLib und den Clanker Fork.
-2. Verschiebe eine frühere deutsche Ergänzung für den Fork aus `mods`. Entpacke `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip` direkt nach `mods`. Die Datei `mod_info.json` muss unmittelbar im Ordner `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2` liegen.
-3. Aktiviere im Launcher beide Bibliotheken, den Clanker Fork und **AdvancedGunneryControl – Clanker Fork Deutsch**. Verwende nur eine deutsche Ergänzung. Der deutsche Katalog muss nach dem Original geladen werden.
+Du brauchst den **Clanker Fork 1.23.0**, LazyLib und MagicLib separat. Die deutsche Grundspielübersetzung ist optional.
+
+1. Beende Starsector. Installiere die benötigten Bibliotheken und den Clanker Fork, falls sie noch fehlen.
+2. Falls du bereits ein deutsches Sprachpaket für den Fork verwendest, verschiebe dessen Ordner aus `mods`. Lass die Originalmod und die Bibliotheken an ihrem Platz.
+3. Entpacke `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2.zip` direkt nach `mods`. Die Datei `mod_info.json` muss unmittelbar im Ordner `AdvancedGunneryControl-Clanker-Fork-Deutsch-v0.1.2` liegen.
+4. Aktiviere im Launcher beide Bibliotheken, den Clanker Fork und **AdvancedGunneryControl – Clanker Fork Deutsch**. Verwende nur eine deutsche Ergänzung. Der deutsche Katalog muss nach dem Original geladen werden.
 
 ## Im Spiel
 
@@ -45,7 +48,7 @@ Wie sich ein Wechsel in deiner laufenden Kampagne auswirkt, kann von deiner Moda
 
 ## Herkunft und Lizenz
 
-Die deutsche Bearbeitung stammt von Starsector Deutsch. Die Datei `LICENSE.txt` enthält den vollständigen [MIT-Lizenztext des Clanker Forks](../../NOTICE.md).
+Die deutsche Bearbeitung stammt von Starsector Deutsch. Die Datei `LICENSE.txt` enthält den vollständigen [MIT-Lizenztext des Clanker Forks 1.23.0](https://github.com/ExiledPortals/starsector-advanced-weapon-control/blob/1.23.0/LICENSE). Weitere Angaben zur Herkunft findest du in den [Projekthinweisen](../../NOTICE.md).
 
 [Installation](../../docs/Installation.md) · [Kompatibilität](../../docs/Kompatibilitaet.md) · [Hilfe](../../docs/Hilfe.md)
 

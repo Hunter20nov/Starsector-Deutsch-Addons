@@ -8,7 +8,7 @@ Für [Nexerelin](../Mods/Nexerelin/README.md) ist noch kein Download verfügbar.
 
 ## Brauche ich TriOS?
 
-Nein. Du kannst beide Sprachpakete weiterhin von Hand installieren. Clanker Fork Deutsch 0.1.1 und Stellar Network Revamped Deutsch 0.1.2 haben noch keine Versionsprüfung. [Wechsle einmalig manuell](Installation.md#aktualisieren-oder-entfernen), auch wenn dir kein Update angezeigt wird.
+Nein. Du kannst beide Sprachpakete weiterhin von Hand installieren. Clanker Fork Deutsch 0.1.1 und Stellar Network Revamped Deutsch 0.1.2 haben noch keine Versionsprüfung. Falls du eine dieser Fassungen nutzt, [wechsle einmalig manuell](Installation.md#aktualisieren-oder-entfernen).
 
 ## Welche Ausgabe von AdvancedGunneryControl habe ich?
 
@@ -18,7 +18,7 @@ Auf der Seite zum [Clanker Fork](../Mods/AdvancedGunneryControl-Clanker-Fork/REA
 
 Prüfe, ob die Originalmod und die deutsche Ergänzung in getrennten Ordnern liegen und beide im Launcher aktiviert sind. Ein weiterer Sprachkatalog kann deutsche Texte überschreiben.
 
-- **Clanker Fork** – Die Namen der Waffentags und Schiffsmodi bleiben englisch. Wenn du mit dem Mauszeiger über einem Tag verweilst, erscheint seine deutsche Erklärung.
+- **Clanker Fork** – Die Namen der Waffentags und Schiffsmodi bleiben englisch. Wenn du den Mauszeiger über einen Waffentag hältst, erscheint seine deutsche Erklärung.
 - **Stellar Network Revamped** – Prüfe die [Ordnernamen und den vollständigen Pfad](../Mods/Stellar-Network-Revamped/README.md#installation). Einzelne fest eingebaute Anzeigen und Einstellungen können englisch bleiben.
 
 ## Warum reagiert im Gefecht noch eine andere Funktion auf J?
