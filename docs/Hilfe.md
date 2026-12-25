@@ -16,7 +16,9 @@ Auf der Seite zum [Clanker Fork](../Mods/AdvancedGunneryControl-Clanker-Fork/REA
 
 ## Warum bleiben Texte englisch?
 
-Prüfe, ob die Originalmod und die deutsche Ergänzung in getrennten Ordnern liegen und beide im Launcher aktiviert sind. Ein weiterer Sprachkatalog kann deutsche Texte überschreiben.
+Prüfe, ob die Originalmod und die deutsche Ergänzung in getrennten Ordnern liegen und beide im Launcher aktiviert sind.
+
+Auch wenn du alles richtig installiert hast, können andere Mods englische Texte hinzufügen oder bereits übersetzte Texte des Grundspiels ersetzen. Das kann auch durch einen weiteren Sprachkatalog passieren. Ein passendes Sprachpaket kann einen Teil dieser Texte übersetzen.
 
 - **Clanker Fork** – Die Namen der Waffentags und Schiffsmodi bleiben englisch. Wenn du den Mauszeiger über einen Waffentag hältst, erscheint seine deutsche Erklärung.
 - **Stellar Network Revamped** – Prüfe die [Ordnernamen und den vollständigen Pfad](../Mods/Stellar-Network-Revamped/README.md#installation). Einzelne fest eingebaute Anzeigen und Einstellungen können englisch bleiben.
